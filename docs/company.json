@@ -3,9 +3,15 @@
   "company": "GT GROUND ENGINEERING & CONSTRUCTION SERVICES SRL",
   "brand": "GT Ground Engineering",
   "status": "activ",
-  "location": ["București"],
-  "website": ["https://gtengineering.ro"],
-  "career": ["https://gtengineering.ro/ro/alatura-te-echipei"],
+  "location": [
+    "București"
+  ],
+  "website": [
+    "https://gtengineering.ro"
+  ],
+  "career": [
+    "https://gtengineering.ro/ro/alatura-te-echipei"
+  ],
   "scraperFile": "https://github.com/peviitor-scrapers/gt-ground-engineering-construction-services-srl-python-scraper",
   "ownJobUrlPrefix": "https://gtengineering.ro/ro/alatura-te-echipei"
 }
